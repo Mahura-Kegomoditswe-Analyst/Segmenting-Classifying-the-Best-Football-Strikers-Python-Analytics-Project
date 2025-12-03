@@ -1,0 +1,66 @@
+## 📝 Assignment Answers – Strikers Project
+
+Below are the answers based on the analysis of the 500-striker dataset using Python, statistical tests, and the Logistic Regression model.
+
+---
+
+### **1. What is the maximum goal scored by an individual striker?**  
+**➡️ 34 goals**
+
+---
+
+### **2. What is the portion of Right-footed strikers within the dataset?**  
+**➡️ 53.4%**
+
+---
+
+### **3. Which nationality strikers have the highest average number of goals scored?**  
+**➡️ Brazil and Spain**
+
+---
+
+### **4. What is the average conversion rate for left-footed players?**  
+**➡️ 0.198086**
+
+---
+
+### **5. How many left-footed players are from France?**  
+**➡️ 42 players**
+
+---
+
+### **6. What is the correlation coefficient between Hold-up Play and Consistency Score?**  
+**➡️ 0.147 (weak positive correlation)**
+
+---
+
+### **7. What is the p-value for the Shapiro-Wilk test of consistency score? Is it normally distributed?**  
+**➡️ 0.451 — Yes, normally distributed (p > 0.05)**
+
+---
+
+### **8. What is the p-value for Levene's test of ANOVA analysis? Is heteroscedasticity assumed?**  
+**➡️ 0.808 — Yes, heteroscedasticity is accepted (p > 0.05)**
+
+---
+
+### **9. Is there any significant correlation between strikers' Hold-up Play and Consistency Rate?**  
+**➡️ Yes, there is a weak but significant positive correlation between Hold-up Play and Consistency Rate.**
+
+---
+
+### **10. Describe the beta value of Hold-up Play found in regression analysis.**  
+**➡️ Beta = 0.0015.**  
+It indicates that for every 1-point increase in Hold-up Play score, the Consistency score increases by 0.0015 points.
+
+---
+
+### **11. What is the average Total Contribution Score for the Best Strikers?**  
+**➡️ 123.39**
+
+---
+
+### **12. What is the accuracy score of the Logistic Regression model? How many regular strikers were predicted correctly? How many best strikers were predicted incorrectly?**  
+**➡️ Accuracy: 97%**  
+- **42 regular strikers** predicted correctly  
+- **3 best strikers** predicted incorrectly
